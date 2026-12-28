@@ -127,7 +127,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install libglew-dev libglfw3-dev libsdl2-dev libogg-dev libtheora-dev libvorbis-dev
+          sudo apt-get install -y libglew-dev libglfw3-dev libsdl2-dev libogg-dev libtheora-dev libvorbis-dev
       - name: Build RSDKv3
         run: |
           cmake -B build ${{env.GENERAL_FLAGS}} ${{env.GENERAL_LINUX_FLAGS}}
